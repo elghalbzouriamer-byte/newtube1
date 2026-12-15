@@ -96,6 +96,8 @@ public class MobileSignInActivity extends MobileActivity implements SignInView {
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        finish();
+        return;
 
         setContentView(R.layout.activity_mobile_signin);
 
